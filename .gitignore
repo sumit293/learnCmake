@@ -1,0 +1,19 @@
+# Visual Studio
+.vs/
+*.vsidx
+*.user
+*.suo
+
+# CMake build files
+build/
+out/
+CMakeFiles/
+CMakeCache.txt
+cmake-build-*/
+
+# Compiled files
+*.exe
+*.obj
+*.o
+*.pdb
+*.ilk
